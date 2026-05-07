@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #bcddea;
+  color: #243634;
+  font-family: "Quicksand", Arial, sans-serif;
+}
+
+main {
+  width: min(920px, calc(100vw - 32px));
+  margin: 0 auto;
+  padding: 34px 0;
+  text-align: center;
+}
+
+#sketch-holder {
+  display: grid;
+  place-items: center;
+}
+
+canvas {
+  width: min(100%, 860px) !important;
+  height: auto !important;
+  border-radius: 18px;
+}
